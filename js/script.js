@@ -716,7 +716,7 @@
       print(L("Linguagens: Python, Java, JavaScript, TypeScript e SQL.",
               "Languages: Python, Java, JavaScript, TypeScript and SQL."));
       print("Web: Django, React, Node.js, HTML, CSS, Bootstrap.");
-      print(L("Ferramentas: Selenium e Git.", "Tools: Selenium and Git."));
+      print(L("Ferramentas: Selenium, Git e Docker.", "Tools: Selenium, Git and Docker."));
     },
     trajetoria: function(){
       print(L("2023: início da graduação em Ciência da Computação.",
