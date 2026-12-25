@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR" class="js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Leonardo Vieira, desenvolvedor de software formado em Ciência da Computação. Aplicações web, integrações com IA e automações. Experiência anterior como estagiário de TI no iluMinas, laboratório de inovação do TRF6. Belo Horizonte ou remoto." />
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+<title>Leonardo Vieira · Desenvolvedor de Software</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+<noscript><link rel="stylesheet" href="css/noscript.css" /></noscript>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+
+<!-- ABERTURA -->
+<div id="preloader" role="status" aria-label="Loading portfolio">
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="core">
+    <div class="name-mask">
+      <p class="boot-name">Leonardo <span class="surname">Vieira</span></p>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="boot-role">Software Developer</p>
+  </div>
+  <span class="pct" id="loadPct" aria-hidden="true">0%</span>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" data-text="VIEIRA_" aria-label="VIEIRA"><span class="logo-word">VIEIRA</span><em>_</em></a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#stack">Stack</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+      <button type="button" id="langPt" class="active" aria-pressed="true">PT</button>
+      <button type="button" id="langEn" aria-pressed="false">EN</button>
+    </div>
+    <button class="sound-btn off" id="soundBtn" aria-pressed="false" title="Ligar/desligar sons de navegação">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M4 10v4h4l5 4V6l-5 4H4z" fill="currentColor" stroke="none"/>
+        <path class="waves" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>
+      </svg>
+      <span id="soundLabel">SOM OFF</span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <div class="hero" id="inicio">
+    <div class="hero-grid">
+      <div>
+        <p class="hello mono rise d1">&gt; Olá, mundo. Eu sou</p>
+        <h1 class="rise d2">Leonardo<span class="surname">Vieira</span></h1>
+        <p class="role-line mono rise d3"><span id="roleText">Desenvolvedor de Software</span><span class="cursor" aria-hidden="true"></span></p>
+        <p class="lead rise d4">Formado em <strong>Ciência da Computação</strong>, construo <strong>aplicações web</strong>, <strong>integrações com IA</strong> e <strong>automações</strong>.</p>
+        <div class="cta-row rise d5">
+          <a class="btn" href="#projetos">Ver projetos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+          </a>
+          <a class="btn ghost resume-link" href="assets/curriculos/Curriculo-Leonardo-Vieira.pdf" download="Curriculo-Leonardo-Vieira.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>
+            Currículo (PDF)
+          </a>
+        </div>
+      </div>
+      <div class="photo-col rise d3">
+        <div class="photo-frame" id="photoFrame">
+          <img src="assets/img/leonardo.jpg" alt="Foto de Leonardo Vieira" width="340" height="340" />
+          <span class="photo-glitch photo-glitch-a" aria-hidden="true"><img src="assets/img/leonardo.jpg" alt="" width="340" height="340" /></span>
+          <span class="photo-glitch photo-glitch-b" aria-hidden="true"><img src="assets/img/leonardo.jpg" alt="" width="340" height="340" /></span>
+        </div>
+        <p class="status mono"><span class="pulse"></span>Online · Aberto a oportunidades</p>
+      </div>
+    </div>
+    <div class="scroll-hint mono" aria-hidden="true">ROLE</div>
+  </div>
+</main>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span><b>PYTHON</b> ✦ DJANGO ✦ <b>JAVASCRIPT</b> ✦ TYPESCRIPT ✦ <b>REACT</b> ✦ NODE.JS ✦ <b>JAVA</b> ✦ SQL ✦ <b>SELENIUM</b> ✦ HTML ✦ <b>CSS</b> ✦ BOOTSTRAP ✦ <b>GIT</b> ✦&nbsp;</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="sec-head reveal"><span class="idx mono">01.</span><h2>Sobre</h2><span class="rule"></span></div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>Sou desenvolvedor de software e, ao longo de <strong>quatro anos de programação</strong>, desenvolvi <strong>soluções de software</strong> que vão de <strong>aplicações web</strong> completas a <strong>integrações com Inteligência Artificial</strong> e <strong>automações</strong> que simplificam rotinas e processos. Meu trabalho atravessa o ciclo inteiro, da ideia e da arquitetura ao banco de dados, à interface e aos testes.</p>
+        <p>Atuei como <strong>estagiário de TI no iluMinas</strong>, o laboratório de inovação do <strong>TRF6</strong> (Tribunal Regional Federal da 6ª Região), de julho de 2025 a dezembro de 2026. Lá participei das etapas de criação e desenvolvimento, testes, gestão e manutenção de sites, além de trabalhar com ferramentas de Inteligência Artificial e bibliotecas de prompts para apoiar as equipes do setor jurídico.</p>
+        <p>Busco <strong>oportunidades de nível júnior na área de TI</strong>. Estou em <strong>Belo Horizonte</strong>, com disponibilidade para trabalho <strong>presencial ou híbrido</strong> na cidade e <strong>remoto para todo o Brasil</strong>.</p>
+      </div>
+      <dl class="facts reveal r1">
+        <div><dt>Formação</dt><dd>Ciência da Computação, 2026</dd></div>
+        <div><dt>Experiência anterior</dt><dd>Estágio de TI no iluMinas, TRF6</dd></div>
+        <div><dt>Foco</dt><dd>Aplicações web, IA e automações</dd></div>
+        <div><dt>Inglês</dt><dd>Intermediário</dd></div>
+        <div><dt>Local</dt><dd>Belo Horizonte, MG ou remoto</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="sec-head reveal"><span class="idx mono">02.</span><h2>Projetos</h2><span class="rule"></span></div>
+    <p class="sec-sub reveal">Projetos reais do meu GitHub. Clique em um card para ver o código, os commits e a evolução de cada um.</p>
+
+    <a class="project reveal" href="https://github.com/leovieirad/Projeto-Kanban" target="_blank" rel="noopener">
+      <span class="num">01</span>
+      <div>
+        <h3>Sistema Kanban</h3>
+        <p>Quadro online para organizar tarefas pessoais em colunas como A Fazer, Em Andamento e Concluído, com quadros personalizáveis, cadastro e login, e arrastar e soltar para mover cada tarefa.</p>
+        <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">HTML/CSS/JS</span></div>
+      </div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="project reveal" href="https://github.com/leovieirad/Projeto-PlataformaCursos-Django" target="_blank" rel="noopener">
+      <span class="num">02</span>
+      <div>
+        <h3>Plataforma de Cursos</h3>
+        <p>Plataforma para estudar online com aulas em vídeo, catálogo de cursos, comentários por aula e acompanhamento de progresso, com pontos, insígnias e ranking para manter a motivação.</p>
+        <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">Bootstrap</span></div>
+      </div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="project reveal" href="https://github.com/leovieirad/Projeto-E-commerce-Django" target="_blank" rel="noopener">
+      <span class="num">03</span>
+      <div>
+        <h3>Loja Virtual</h3>
+        <p>Loja online com cadastro e login, catálogo de produtos administrável, carrinho com total atualizado em tempo real e finalização de pedidos com opções de pagamento simuladas.</p>
+        <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">HTML/CSS/JS</span></div>
+      </div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="project reveal" href="https://github.com/leovieirad/Projeto-Agenda-Django" target="_blank" rel="noopener">
+      <span class="num">04</span>
+      <div>
+        <h3>Agenda</h3>
+        <p>Agenda para criar, editar e visualizar compromissos e eventos, com calendário integrado, busca e filtros por data ou tipo e lembretes simulados para não perder nenhum compromisso.</p>
+        <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">HTML/CSS/JS</span></div>
+      </div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="project reveal" href="https://github.com/leovieirad/Projeto-Blog-Django" target="_blank" rel="noopener">
+      <span class="num">05</span>
+      <div>
+        <h3>Blog</h3>
+        <p>Plataforma para publicar e ler conteúdos, com criação, edição e exclusão de postagens, formatação básica e navegação organizada entre os artigos para leitores e administradores.</p>
+        <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">HTML/CSS/JS</span></div>
+      </div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack">
+    <div class="sec-head reveal"><span class="idx mono">03.</span><h2>Stack</h2><span class="rule"></span></div>
+    <div class="stack-groups">
+      <div class="stack-box reveal">
+        <h3>Linguagens</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Java</span>
+          <span class="tag">JavaScript</span><span class="tag">TypeScript</span>
+          <span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="stack-box reveal r1">
+        <h3>Web</h3>
+        <div class="tags">
+          <span class="tag">Django</span><span class="tag">React</span><span class="tag">Node.js</span>
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span>
+        </div>
+      </div>
+      <div class="stack-box reveal r2">
+        <h3>Ferramentas</h3>
+        <div class="tags">
+          <span class="tag">Selenium</span><span class="tag">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAJETÓRIA -->
+  <section id="trajetoria">
+    <div class="sec-head reveal"><span class="idx mono">04.</span><h2>Trajetória</h2><span class="rule"></span></div>
+    <ul class="timeline">
+      <li class="reveal">
+        <span class="when mono">2023</span>
+        <h3>Início da graduação</h3>
+        <p>Iniciei a graduação em Ciência da Computação e passei a transformar estudo em prática, com projetos desde os primeiros períodos.</p>
+      </li>
+      <li class="reveal">
+        <span class="when mono">Durante a graduação</span>
+        <h3>Projetos e cursos</h3>
+        <p>Construí sistemas, interfaces web e automações, e complementei a formação com certificações como Google Cloud e Cisco, além de cursos de Python, Java e JavaScript.</p>
+      </li>
+      <li class="reveal">
+        <span class="when mono">Julho de 2025 a dezembro de 2026</span>
+        <h3>Estágio de TI no iluMinas</h3>
+        <p>Atuei no laboratório de inovação do TRF6, participando das etapas de criação e desenvolvimento, testes, gestão e manutenção de sites, além de trabalhar com ferramentas de Inteligência Artificial e bibliotecas de prompts para apoiar as equipes do setor jurídico.</p>
+      </li>
+      <li class="reveal">
+        <span class="when mono">2026</span>
+        <h3>Conclusão da graduação</h3>
+        <p>Fechei o ciclo iniciado em 2023 com a base que a graduação me deu em algoritmos, estruturas de dados, sistemas e Inteligência Artificial, e com a prática de transformar esse conhecimento em projetos reais. É dessa combinação de fundamento e mão na massa que parto para construir produtos que as pessoas usam de verdade.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- TERMINAL -->
+  <section id="terminal">
+    <div class="sec-head reveal"><span class="idx mono">05.</span><h2>Terminal</h2><span class="rule"></span></div>
+    <p class="sec-sub reveal">Uma pequena parte interativa do portfólio. Digite um comando e explore meu perfil pelo teclado.</p>
+    <div class="term-window reveal">
+      <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">leonardo@portfolio: ~</span></div>
+      <div class="terminal mono" id="termOut" aria-live="polite"></div>
+      <form class="term-form mono" id="termForm">
+        <span class="prompt">leonardo@portfolio:~$</span>
+        <input id="termInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+               placeholder="Digite 'ajuda'" aria-label="Comando do terminal" />
+      </form>
+    </div>
+    <p class="term-hint reveal">Atalhos:
+      <button type="button" data-cmd="ajuda">Ajuda</button>
+      <button type="button" data-cmd="projetos">Projetos</button>
+      <button type="button" data-cmd="stack">Stack</button>
+      <button type="button" data-cmd="contato">Contato</button>
+      <button type="button" data-cmd="limpar">Limpar</button>
+    </p>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="sec-head reveal"><span class="idx mono">06.</span><h2>Contato</h2><span class="rule"></span></div>
+    <p class="contact-big reveal">Vamos<br />construir <em>algo?</em></p>
+    <p class="sec-sub reveal mt-0">Estou em <strong class="text-normal">Belo Horizonte, MG</strong>, e aberto a oportunidades de nível júnior na área de TI. Aceito trabalho presencial ou híbrido em BH e remoto para todo o Brasil.</p>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <span class="label mono">E-mail</span>
+        <div class="contact-actions">
+          <button class="copy-btn" id="copyEmail" type="button">Copiar e-mail</button>
+          <a class="btn ghost" href="mailto:contatoleovieirad@gmail.com">Abrir e-mail</a>
+        </div>
+      </div>
+      <div class="contact-card reveal r1">
+        <span class="label mono">GitHub</span>
+        <div class="contact-actions">
+          <a class="btn" href="https://github.com/leovieirad" target="_blank" rel="noopener">Ver perfil</a>
+        </div>
+      </div>
+      <div class="contact-card reveal r2">
+        <span class="label mono">LinkedIn</span>
+        <div class="contact-actions">
+          <a class="btn" href="https://www.linkedin.com/in/leovieirads/" target="_blank" rel="noopener">Conectar</a>
+        </div>
+      </div>
+      <div class="contact-card reveal r3">
+        <span class="label mono">Currículo</span>
+        <div class="contact-actions">
+          <a class="btn resume-link" href="assets/curriculos/Curriculo-Leonardo-Vieira.pdf" download="Curriculo-Leonardo-Vieira.pdf">Baixar PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="mono">
+  <span>© <span id="year">2026</span> Leonardo Vieira</span>
+  <span>HTML, CSS e JavaScript, com sons sintetizados no navegador</span>
+  <a href="#inicio">Voltar ao topo ↑</a>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
