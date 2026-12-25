@@ -6,11 +6,16 @@ Meu portfólio pessoal, onde apresento minha trajetória, meus projetos e as tec
 
 ## ✨ Funcionalidades (Features)
 
-- **Bilíngue PT/EN:** alternador de idioma que traduz o site inteiro, com o currículo baixado no idioma ativo. *(Bilingual PT/EN: a language switcher that translates the whole site, with the resume downloaded in the active language.)*
-- **Abertura animada e animações de rolagem.** *(Animated intro and scroll animations.)*
-- **Sons de navegação** sintetizados com Web Audio, desligados por padrão. *(Navigation sounds synthesized with Web Audio, off by default.)*
-- **Terminal interativo** com comandos como `ajuda`, `projetos`, `stack` e `contato`. *(Interactive terminal with commands such as `help`, `projects`, `stack` and `contact`.)*
-- **Responsivo** para celular, tablet e desktop. *(Responsive for phones, tablets and desktops.)*
+- **PT/EN:** alternador de idioma que traduz o site inteiro, com o currículo baixado no idioma ativo.
+  > PT/EN: a language switcher that translates the whole site, with the resume downloaded in the active language.
+- **Abertura animada e animações de rolagem.**
+  > Animated intro and scroll animations.
+- **Sons de navegação** sintetizados com Web Audio, desligados por padrão.
+  > Navigation sounds synthesized with Web Audio, off by default.
+- **Terminal interativo** com comandos como `ajuda`, `projetos`, `stack` e `contato`.
+  > Interactive terminal with commands such as `help`, `projects`, `stack` and `contact`.
+- **Responsivo** para celular, tablet e desktop.
+  > Responsive for phones, tablets and desktops.
 
 ## 🛠️ Tecnologias Utilizadas (Technologies Used)
 
